@@ -7,11 +7,11 @@ Cài Docker Desktop và bật chế độ Linux containers. Máy cần ít nhấ
 Tải hai tệp từ Release
 
 - `ODC-data.zip`
-- `odc-local-eakao-training-20261228.zip`
+- `ODC-Light-PC-Installer.zip`
 
 ## 2. Giải nén dữ liệu
 
-Giải nén `ODC-data.zip` vào **D:\\**. Kiểm tra cấu trúc
+Giải nén `ODC-data.zip` vào **D:\**. Kiểm tra cấu trúc
 
 ```text
 D:\ODC-data\
@@ -22,9 +22,9 @@ D:\ODC-data\
 
 ## 3. Khởi động
 
-Giải nén bộ cài vào một thư mục mới, chẳng hạn `D:\\ODC-training`. Mở Docker Desktop, sau đó chạy `Start.cmd` trong thư mục có `compose.yaml`.
+Giải nén `ODC-Light-PC-Installer.zip` vào một thư mục mới, chẳng hạn `D:\ODC-training`. Mở Docker Desktop, sau đó chạy `Start.cmd` trong thư mục có `compose.yaml`.
 
-Chờ xuất hiện `Using local TIFF cache at D:\\ODC-data` và `Ready`. Mở [Jupyter](http://localhost:8888/lab), lấy token từ `.env` trong thư mục cài. Explorer ở [localhost:8080](http://localhost:8080).
+Chờ xuất hiện `Using local TIFF cache at D:\ODC-data` và `Ready`. Mở [Jupyter](http://localhost:8888/lab), lấy token từ `.env` trong thư mục cài. Explorer ở [localhost:8080](http://localhost:8080).
 
 ## 4. Chạy bài tập
 
